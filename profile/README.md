@@ -110,7 +110,7 @@ Every tool a student uses today covers one or two of these steps. WePrepare is t
 
 ## By the numbers
 
-<img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/numbers.svg" width="100%" alt="WePrepare by the numbers: 18 modules working together as one platform; 39 AI interviewers; 323 concepts in one skill graph; more than 1,100 interview questions, at least three per concept; 3.2 seconds from an answer to the interviewer's reply at the 95th percentile; 342 of 342 assessments quote the student's own words; 4.50 rupees in model costs for a 30-minute spoken interview; more than 3,700 automated tests." />
+<img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/numbers.svg" width="100%" alt="WePrepare by the numbers: 18 modules working together as one platform; 39 AI interviewers; 323 concepts in one skill graph; more than 1,100 interview questions, at least three per concept; 3.2 seconds from an answer to the interviewer's reply at the 95th percentile; 342 of 342 assessments quote the student's own words; 63 career roles, read from real job postings; more than 3,700 automated tests." />
 
 <sub>Measured on the running platform, November 2026.</sub>
 
@@ -122,7 +122,7 @@ Every tool a student uses today covers one or two of these steps. WePrepare is t
 - **Feedback you can defend.** Every point quotes the answer, and numbers appear only after faculty calibration.
 - **Your data stays with you.** WePrepare runs on servers the college controls.
 - **Practice, not cheating.** No live-interview "copilot", by design.
-- **Low running cost.** About ₹4.50 of model time per 30-minute interview.
+- **Business enquiries.** For pilots and partnerships, [write to the founders](#team).
 
 ## Where we are
 
@@ -145,6 +145,8 @@ WePrepare is built by its three co-founders.
 </table>
 
 <h3 align="center">Run a placement cell, or teach a final-year class?<br />Bring WePrepare to your campus. We're choosing our first partner colleges now.</h3>
+
+<p align="center">For business enquiries, partnerships and pilots:</p>
 
 <p align="center">
   <a href="mailto:anshbajpai2005@gmail.com,abhinavnair2nt5@gmail.com?subject=WePrepare%20for%20our%20campus"><img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/cta.svg" width="320" alt="Write to the founders" /></a>
