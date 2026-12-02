@@ -14,7 +14,8 @@ WePrepare puts students in front of a full AI interview panel. The interviewers 
   <a href="#memory"><b>Memory</b></a> &nbsp;·&nbsp;
   <a href="#rounds"><b>Every round</b></a> &nbsp;·&nbsp;
   <a href="#why"><b>Why WePrepare</b></a> &nbsp;·&nbsp;
-  <a href="#colleges"><b>For colleges</b></a>
+  <a href="#colleges"><b>For colleges</b></a> &nbsp;·&nbsp;
+  <a href="#team"><b>Team</b></a>
 </p>
 
 <picture>
@@ -129,7 +130,25 @@ Every tool a student uses today covers one or two of these steps. WePrepare is t
 
 **Next.** A six-week pilot with our first partner colleges. Faculty review the questions and check the scores against human raters before students see a single number.
 
+<a id="team"></a>
+
+## The team
+
+WePrepare is built by its three co-founders.
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><b>Abhinav Nair</b><br /><sub>Co-founder</sub><br /><a href="mailto:abhinavnair2nt5@gmail.com">abhinavnair2nt5@gmail.com</a></td>
+    <td width="33%" align="center" valign="top"><b>Ansh Bajpai</b><br /><sub>Co-founder</sub><br /><a href="mailto:anshbajpai2005@gmail.com">anshbajpai2005@gmail.com</a></td>
+    <td width="33%" align="center" valign="top"><b>GS Adithya Krishna</b><br /><sub>Co-founder</sub></td>
+  </tr>
+</table>
+
 <h3 align="center">Run a placement cell, or teach a final-year class?<br />Bring WePrepare to your campus. We're choosing our first partner colleges now.</h3>
+
+<p align="center">
+  <a href="mailto:anshbajpai2005@gmail.com,abhinavnair2nt5@gmail.com?subject=WePrepare%20for%20our%20campus"><img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/cta.svg" width="320" alt="Write to the founders" /></a>
+</p>
 
 <details>
   <summary><b>Under the hood</b></summary>
