@@ -138,8 +138,8 @@ WePrepare is built by its three co-founders.
 
 <table>
   <tr>
-    <td width="33%" align="center" valign="top"><b>Abhinav Nair</b><br /><sub>Co-founder</sub><br /><a href="mailto:abhinavnair2nt5@gmail.com">abhinavnair2nt5@gmail.com</a></td>
     <td width="33%" align="center" valign="top"><b>Ansh Bajpai</b><br /><sub>Co-founder</sub><br /><a href="mailto:anshbajpai2005@gmail.com">anshbajpai2005@gmail.com</a></td>
+    <td width="33%" align="center" valign="top"><b>Abhinav Nair</b><br /><sub>Co-founder</sub><br /><a href="mailto:abhinavnair2nt5@gmail.com">abhinavnair2nt5@gmail.com</a></td>
     <td width="33%" align="center" valign="top"><b>GS Adithya Krishna</b><br /><sub>Co-founder</sub></td>
   </tr>
 </table>
