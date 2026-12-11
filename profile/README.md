@@ -76,17 +76,15 @@ Every assessed answer moves your estimate in a skill graph of 323 concepts and t
 
 ## Rounds
 
-<table>
-  <tr>
-    <td width="52%" valign="top"><img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/gd.webp" width="100%" alt="A group discussion room: the student and three AI participants, Bhavana, Dev and Farhan, debate a motion with a moderator and a timer." /></td>
-    <td valign="top">
-      Group discussion: AI participants or your friends, plus a moderator. The report shows how you took part, including whether you built on others or took over.<br /><br />
-      Course viva: spoken questions from your own course slides, each cited to its page. Slides that are only pictures are read too.<br /><br />
-      Coding: an editor with hidden tests, measured complexity and a replay of how you worked.<br /><br />
-      Aptitude: practice by area, with timed sections.
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/rounds-dark.svg" />
+  <img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/rounds-light.svg" width="100%" alt="Four practice rounds shown as illustrated cards: a group discussion with three AI participants and a timer, a course viva with a question cited to a slide, a coding round with hidden tests and complexity, and a timed aptitude section." />
+</picture>
+
+- Group discussion: AI participants or your friends, plus a moderator. The report shows how you took part, including whether you built on others or took over.
+- Course viva: spoken questions from your own course slides, each cited to its page. Slides that are only pictures are read too.
+- Coding: an editor with hidden tests, measured complexity and a replay of how you worked.
+- Aptitude: practice by area, with timed sections.
 
 ## Set up for your college
 
