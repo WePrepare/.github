@@ -1,7 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner-still.png" />
-    <img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner.webp" width="100%" alt="WePrepare. Meet the panel before the panel. A mock interview run by three AI interviewers who follow up on what you actually said." />
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner-still.png" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner-light-still.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner.webp" />
+    <img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner-light.webp" width="100%" alt="WePrepare. Meet the panel before the panel. A mock interview run by three AI interviewers who follow up on what you actually said." />
   </picture>
 </p>
 
