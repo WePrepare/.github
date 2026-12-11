@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner.svg" width="100%" alt="WePrepare. Meet the panel before the panel. An AI interview panel for campus placements." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner-still.png" />
+    <img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/banner.webp" width="100%" alt="WePrepare. Meet the panel before the panel. A mock interview run by three AI interviewers who follow up on what you actually said." />
+  </picture>
 </p>
 
 <h3 align="center">Your first interview panel shouldn't be the real one.</h3>
