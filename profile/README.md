@@ -140,7 +140,7 @@ WePrepare is built by its three co-founders.
   <tr>
     <td width="33%" align="center" valign="top"><b>Ansh Bajpai</b><br /><sub>Co-founder</sub><br /><a href="mailto:anshbajpai2005@gmail.com">anshbajpai2005@gmail.com</a></td>
     <td width="33%" align="center" valign="top"><b>Abhinav Nair</b><br /><sub>Co-founder</sub><br /><a href="mailto:abhinavnair2nt5@gmail.com">abhinavnair2nt5@gmail.com</a></td>
-    <td width="33%" align="center" valign="top"><b>GS Adithya Krishna</b><br /><sub>Co-founder</sub></td>
+    <td width="33%" align="center" valign="top"><b>GS Adithya Krishna</b><br /><sub>Co-founder</sub><br /><a href="mailto:adithyakrishnags@gmail.com">adithyakrishnags@gmail.com</a></td>
   </tr>
 </table>
 
@@ -149,7 +149,7 @@ WePrepare is built by its three co-founders.
 <p align="center">For business enquiries, partnerships and pilots:</p>
 
 <p align="center">
-  <a href="mailto:anshbajpai2005@gmail.com,abhinavnair2nt5@gmail.com?subject=WePrepare%20for%20our%20campus"><img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/cta.svg" width="320" alt="Write to the founders" /></a>
+  <a href="mailto:anshbajpai2005@gmail.com,abhinavnair2nt5@gmail.com,adithyakrishnags@gmail.com?subject=WePrepare%20for%20our%20campus"><img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/cta.svg" width="320" alt="Write to the founders" /></a>
 </p>
 
 <details>
