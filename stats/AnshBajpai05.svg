@@ -11,5 +11,5 @@
 <g transform="translate(25,82)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Commits:</text><text x="300" y="0" class="stat value">814</text></g>
 <g transform="translate(25,107)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests opened:</text><text x="300" y="0" class="stat value">209</text></g>
 <g transform="translate(25,132)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Pull requests merged:</text><text x="300" y="0" class="stat value">178</text></g>
-<g transform="translate(25,157)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Repositories contributed to:</text><text x="300" y="0" class="stat value">17</text></g>
+<g transform="translate(25,157)"><circle cx="6" cy="-5" r="4" fill="#79ff97"/><text x="22" y="0" class="stat">Repositories contributed to:</text><text x="300" y="0" class="stat value">32</text></g>
 </svg>
