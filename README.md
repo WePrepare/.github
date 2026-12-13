@@ -1,8 +1,8 @@
 # WePrepare
 
-This repository holds the WePrepare organisation page you see at [github.com/WePrepare](https://github.com/WePrepare).
+The organisation page at [github.com/WePrepare](https://github.com/WePrepare).
 
-- The page itself is [`profile/README.md`](profile/README.md).
-- Its images and animations are in [`profile/assets/`](profile/assets/).
+- The page itself: [`profile/README.md`](profile/README.md)
+- Its images and animations: [`profile/assets/`](profile/assets/)
 
-**WePrepare.** Meet the panel before the panel.
+WePrepare. Meet the panel before the panel.
