@@ -1,0 +1,98 @@
+name: contract gate
+# Reusable: call it from a module repo's pull_request workflow. It builds the module's OpenAPI document from the
+# PR's code and fails if that breaks the API other modules call (a route removed, a new required input, a response
+# field dropped), judged against the baseline in WePrepare/Deployment_Analysis (reports/clearance/openapi/).
+#
+# Lives in this public repo because a public repo cannot call a reusable workflow from a private one. The gate scripts and the baseline stay in the private WePrepare/Deployment_Analysis and are fetched with a read-only token.
+#
+# Setup, once:
+#  - a fine-grained token with read-only Contents on this repo, stored as the secret DEPLOYMENT_ANALYSIS_TOKEN
+#    (organization secret, or one per calling repo)
+#
+# The PR's code is imported on a disposable GitHub-hosted VM with the network blocked (clearance/harness/netguard).
+# The token is only handed to the checkout step that fetches this repo, with credentials not persisted.
+on:
+  workflow_call:
+    inputs:
+      repo_name:
+        description: "The repo's name, as in reports/clearance/openapi/<name>.json"
+        required: true
+        type: string
+      target:
+        description: "module:attribute of the FastAPI app, e.g. backend_AUDIT.main:create_app"
+        required: true
+        type: string
+      factory:
+        description: "The target is an app factory (call it to get the app)"
+        required: false
+        default: false
+        type: boolean
+      pythonpath:
+        description: "PYTHONPATH entries, colon-separated, relative to the repo root"
+        required: false
+        default: "Backend"
+        type: string
+      install:
+        description: "Command that installs the backend's dependencies"
+        required: false
+        default: "pip install ."
+        type: string
+      python_version:
+        required: false
+        default: "3.12"
+        type: string
+    secrets:
+      DEPLOYMENT_ANALYSIS_TOKEN:
+        required: true
+      READ_TOKEN:
+        description: "Optional read-only token for the platform's other private repos (e.g. Platform_Core, which most backends install from git). Set only while installing, then removed."
+        required: false
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: module
+      - uses: actions/checkout@v7
+        with:
+          repository: WePrepare/Deployment_Analysis
+          ref: main
+          path: gate
+          token: ${{ secrets.DEPLOYMENT_ANALYSIS_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ inputs.python_version }}
+      - name: Install the module's dependencies
+        working-directory: module
+        env:
+          READ_TOKEN: ${{ secrets.READ_TOKEN }}
+        run: |
+          # The token lets pip fetch private repos over git, and is taken out again before the PR's code is imported.
+          if [ -n "$READ_TOKEN" ]; then
+            for from in "https://github.com/" "ssh://git@github.com/" "git@github.com:"; do
+              git config --global --add url."https://x-access-token:${READ_TOKEN}@github.com/".insteadOf "$from"
+            done
+          fi
+          ${{ inputs.install }}
+          git config --global --remove-section url."https://x-access-token:${READ_TOKEN}@github.com/" 2>/dev/null || true
+          if git config --global --get-regexp '^url\.' > /dev/null; then echo "::error::the read token is still configured"; exit 1; fi
+      - name: Build the OpenAPI document from this PR's code
+        working-directory: module
+        env:
+          TARGET: ${{ inputs.target }}
+          FACTORY: ${{ inputs.factory }}
+          MODULE_PYTHONPATH: ${{ inputs.pythonpath }}
+        run: |
+          IFS=':' read -ra parts <<< "$MODULE_PYTHONPATH"
+          PYTHONPATH=""
+          for p in "${parts[@]}"; do PYTHONPATH="${PYTHONPATH:+$PYTHONPATH:}$PWD/$p"; done
+          export PYTHONPATH
+          args=(--target "$TARGET" --out "$RUNNER_TEMP/openapi.json")
+          [ "$FACTORY" = "true" ] && args+=(--factory)
+          python "$GITHUB_WORKSPACE/gate/clearance/harness/dump_openapi.py" "${args[@]}"
+      - name: Compare with the baseline
+        run: python -I gate/clearance/surface_gate.py --repo "${{ inputs.repo_name }}" --openapi "$RUNNER_TEMP/openapi.json"
