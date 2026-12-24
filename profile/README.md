@@ -121,6 +121,40 @@ Every assessed answer moves your estimate in a skill graph of 323 concepts and t
 - It is practice only. There is no live-interview "copilot".
 - For pilots and partnerships, [write to the founders](#team).
 
+<a id="architecture"></a>
+
+## Architecture
+
+One web app in front, a service for each job behind it. Only the gateway is reachable from the internet; it signs students in and forwards each request with a signed identity.
+
+<img src="https://raw.githubusercontent.com/WePrepare/.github/main/profile/assets/architecture.svg" width="100%" alt="WePrepare system architecture in five layers: the student's browser, the gateway, application services for profile, practice rounds, scoring and growth around a skill graph, a shared core library and infrastructure." />
+
+<details>
+<summary><b>Every link between services</b></summary>
+
+Almost every link is optional, so a round carries on when a service it asks is down.
+
+| Service | Asks |
+| --- | --- |
+| Resume | Skill graph, Panel interview |
+| Job description | Resume, Skill graph, Company guide, Question bank |
+| Company guide | Job description, Skill graph |
+| Jobs | Resume, Job description, Company guide, Skill graph |
+| Panel interview | Resume, Job description, Question bank, Evaluation, Skill graph, Goals |
+| Research viva | Panel interview, Evaluation, Skill graph, Voice engine |
+| Course viva | Skill graph, Voice engine |
+| Live coding | Question bank, Panel interview, Evaluation, Integrity, Skill graph |
+| Aptitude | Question bank, Company guide, Skill graph |
+| Question bank | Evaluation, Skill graph |
+| Evaluation | Question bank, Job description, Skill graph |
+| Communication coach | Panel interview, Group discussion, Course viva, Evaluation, Voice engine |
+| Integrity | Panel interview, Voice engine |
+| Goals | Resume, Job description, GitHub analyzer, Panel interview, Question bank, Skill graph |
+| Counsellor | Panel interview, Skill graph, Voice engine |
+| Reports | Panel interview, Course viva, Aptitude, Communication coach, Goals, Skill graph |
+
+</details>
+
 ## Status
 
 WePrepare is one web app with 18 modules and more than 3,700 automated tests. We've run every module live, end to end, with real models.
