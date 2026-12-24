@@ -7,6 +7,10 @@
   </picture>
 </p>
 
+<p align="center">
+🧪 <b>Testing phase:</b> WePrepare is still being tested. Some things may change or break.
+</p>
+
 <h3 align="center">Your first interview panel shouldn't be the real one.</h3>
 
 <p align="center">
